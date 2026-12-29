@@ -1,0 +1,2 @@
+# Experiment evidence
+The benchmark creates synthetic signals from four disjoint seeds, fits normalization and kNN on training rows only, selects k on validation, and reports clean and stress confusion matrices. The chart is generated from the first independent held-out clip of each class, with relative power scaled separately per clip. The JSON model lists learned scaling and standardized training features; no personal or employer data. Reproduce with `python acoustic.py benchmark`.
